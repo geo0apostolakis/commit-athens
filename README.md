@@ -15,3 +15,7 @@ Coming soon.
 ## License
 
 MIT
+
+## Research
+
+16 research agents, 16 notes, 154 sources on persuasion science, LLM negotiation, face and voice ML, deception science and Greek market culture. Start at [research/README.md](research/README.md).
